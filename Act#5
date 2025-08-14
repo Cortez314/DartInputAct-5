@@ -1,0 +1,35 @@
+import 'dart:io'; 
+void main() { 
+    print("==User Registration=="); 
+    int? firstname; 
+
+    while (age == null) { 
+        stdout.write("Enter your Age: "); 
+        String? input = stdin.readLineSync(); 
+        if (input == null || input.trim().isEmpty) { 
+            print("Error: No input provided. Please enter your age."); 
+            continue; 
+    } 
+
+    int? parsedAge = int.tryParse(input.trim()); 
+    if (parsedAge == null) { 
+        print("Error: Invalid input. Please enter a valid whole number for your age."); 
+
+        continue; 
+    } 
+    if (parsedAge < 0) { 
+        print("Error: Age cannot be negative. Please enter a non-negative number."); 
+
+        continue; 
+    } 
+
+    age = parsedAge; 
+} 
+print("\n== Your Age Is=="); 
+print("Age: $age"); if (age >= 18) { 
+
+    print("You are an Adult!"); 
+} else { 
+        print("You are a Minor"); 
+    } 
+}
